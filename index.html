@@ -8,6 +8,7 @@
 </head>
 <body>
     <div class="login-container">
+        <div class="modal" id="modal-erro">Acesso negado! Email ou senha incorretos.</div>
         <div class="texto">
             <div class="text-content">
                 <h2>Olá!<br>Seja bem-vindo(a) de volta.</h2>
@@ -18,9 +19,9 @@
             <div class="form-content">
                 <img src="./image/logo-formulario.png" alt="Logo do sistema" width="200" height="55">
                 <h3>Faça seu Login</h3>
-                <form>
-                    <input type="text" placeholder="Email">
-                    <input type="password" placeholder="Senha">
+                <form id="login-form">
+                    <input type="text" id="email" placeholder="Email" required>
+                    <input type="password" id="senha" placeholder="Senha" required>
                     <div class="top-link">
                         <a href="#" id="esqueci-senha">Esqueci minha senha</a>
                     </div>
@@ -42,5 +43,6 @@
             </div>
         </div>
     </div>
+    <script src="script.js"></script>
 </body>
 </html>
