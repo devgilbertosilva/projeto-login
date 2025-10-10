@@ -43,6 +43,23 @@
             </div>
         </div>
     </div>
+
+    <!-- Modal de Cadastro -->
+    <div id="modal-cadastro" class="modal-cadastro" style="display: none;">
+      <div class="modal-cadastro-content">
+        <h3>Crie sua conta</h3>
+        <form id="form-cadastro">
+          <input type="email" id="emailCadastro" placeholder="Email" required>
+          <input type="password" id="senhaCadastro" placeholder="Senha" required>
+          <input type="password" id="confirmarSenha" placeholder="Confirmar senha" required>
+          <button type="submit">Cadastrar</button>
+          <p id="mensagemCadastro"></p>
+          <a href="#" id="fecharCadastro" style="display:block;margin-top:10px;color:#0B9DCA;">Cancelar</a>
+        </form>
+      </div>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>
+
